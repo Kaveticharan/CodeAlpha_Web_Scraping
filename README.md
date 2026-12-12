@@ -37,10 +37,10 @@ To extract structured book information from multiple webpages and convert it int
 
 A structured CSV dataset containing the collected book information.
 
-## Files
+- ## Files
 
 - CodeAlpha_Web_Scraping.ipynb
-- books_dataset.csv
+- books_dataset (1).csv
 
 ## Conclusion
 
